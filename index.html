@@ -1,24 +1,28 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clipaw Privacy Policy</title><style>body{font:17px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;max-width:680px;margin:0 auto;padding:40px 22px 80px;color:#1d1d1f;background:#fff}h1{font-size:30px;line-height:1.25}h2{font-size:20px;margin-top:2em}li{margin:.4em 0}a{color:#06c}@media(prefers-color-scheme:dark){body{color:#f5f5f7;background:#1d1d1f}a{color:#2997ff}}</style></head><body><nav><a href="zh/">中文</a></nav><h1>Clipaw Privacy Policy</h1>
-<p>Clipaw is a macOS app—a cat that lives on your desktop and keeps the things you copy and your screenshots. Clipaw does not collect any data. Everything stays on your Mac.</p>
-<h2>No Data Collection</h2>
+<p>Clipaw is a cat that lives on your Mac desktop and keeps your screenshots and the things you copy.</p>
+<p><strong>In short: apart from checking prices and buying through Apple, Clipaw does not go online. It never sends us what you copy or capture. What it saves stays on your own Mac, and you can delete it at any time.</strong></p>
+<h2>We Do Not Collect Your Content</h2>
 <ul>
-<li>Clipaw does not collect any user data. There are no accounts, no analytics, no ads, no third-party code, and no servers of our own.</li>
-<li>Clipaw itself does not connect to the internet. All sounds and images are bundled with the app and are not downloaded online.</li>
-<li>Checking prices, buying the full version, and restoring purchases are handled by Apple's App Store. The developer cannot see your payment information.</li>
+<li>There are no accounts, no analytics, no ads, no third-party code, and no servers of our own.</li>
+<li>All sounds and images are bundled with the app and are not downloaded online.</li>
+<li>Only checking the price, buying the full version, and restoring a purchase use the network. Apple's App Store handles these. We cannot see your payment information.</li>
+<li>If you agree to share data with app developers in your Mac's System Settings, Apple may give us crash reports and usage statistics. Apple collects this data, and you can turn sharing off in System Settings at any time.</li>
+<li>If you email us, we receive your email address and message. We use them only to reply to you.</li>
 </ul>
 <h2>What Is Stored on Your Mac</h2>
-<p>Your data stays on your Mac:</p>
+<p>Clipaw stores the following on your Mac:</p>
 <ul>
-<li><strong>App sandbox folder</strong>: Stores copied text, links, colors, images, and screenshots, along with the timestamp and source app for each item. When you copy a file, only the file path is recorded, not the file contents. The local database is not separately encrypted.</li>
+<li><strong>App sandbox folder</strong>: Stores copied text, links, colors, images, and screenshots, along with the time of each item and sometimes the app it came from. When you copy a file, only its location is recorded, not its contents. This data is not separately encrypted.</li>
 <li><strong>Text recognition in screenshots and images</strong>: Clipaw uses Apple's built-in text recognition on your Mac to read text in screenshots and images. The recognized text is stored locally and used only for search. The free version also runs this recognition, though searching that text is not available in the free version. When you delete an item, its recognized text is deleted with it.</li>
 <li><strong>App preferences</strong>: Stores your cat's name, growth and personality records, and your app settings.</li>
 </ul>
+<p>If you back up your Mac with Time Machine or another tool, the backup may also contain this data.</p>
 <h2>How Long Data Is Kept</h2>
 <ul>
 <li><strong>Free version</strong>: Items are kept for 7 days. This cannot be changed.</li>
-<li><strong>Full version</strong>: Items are kept for 30 days by default, and you can change this to 90 days, 1 year, forever, and other options.</li>
+<li><strong>Full version</strong>: Items are kept for 30 days by default, and you can choose 7 days, 90 days, 1 year, or forever instead.</li>
 <li><strong>Starred items</strong>: Not cleared automatically.</li>
-<li><strong>Storage limit</strong>: Total storage is capped at 2 GB. When that limit is reached, the oldest unstarred items are removed first; starred items are not removed.</li>
+<li><strong>Storage limit</strong>: Clipaw aims to use no more than 2 GB. Above that, the oldest unstarred items are removed first. Starred items are never removed automatically, so storage can go over 2 GB if you star a lot.</li>
 <li><strong>Exceptions</strong>:<ul>
 <li>When switching back from the full version to the free version, the 7-day cleanup does not run for the first two days.</li>
 <li>If your Mac's system date jumps forward by more than two days, or Clipaw has not been opened for more than two days, automatic cleanup waits one day before running.</li>
@@ -28,22 +32,24 @@
 <h2>Deleting Your Data</h2>
 <ul>
 <li>In the nest, you can delete individual items or clear everything. Clearing everything also deletes starred items.</li>
-<li>When items are deleted, their contents are erased from the database.</li>
+<li>When you delete an item, it is erased from Clipaw's records and its image files are deleted. Older backups may still contain it, and you would need to delete it there yourself.</li>
 <li>Screenshots saved as separate files (by default in <code>Pictures/Clipaw</code>, or another folder you chose) are managed by you.</li>
 <li>Simply dragging Clipaw to the Trash does not guarantee macOS will remove its sandbox folder and preferences. To remove your data cleanly, clear the nest before deleting the app.</li>
 </ul>
 <h2>Clipboard and Passwords</h2>
 <ul>
-<li>Clipaw checks every 0.25 seconds whether the clipboard has changed and reads its contents only when a change occurs. Both the free and full versions keep saving clipboard items normally—there is no trial period and no expiration that stops saving.</li>
-<li>Items marked as sensitive or transient are skipped automatically.</li>
+<li>Clipaw checks every 0.25 seconds whether the clipboard has changed and reads its contents only when a change occurs. Both the free and full versions save clipboard items.</li>
+<li>If you copy something on an iPhone or iPad and it reaches this Mac through Apple's Universal Clipboard, Clipaw may save it too.</li>
+<li>Items marked as sensitive, temporary, or auto-generated are skipped automatically.</li>
 <li>Items copied from the following apps are skipped by default: Apple Passwords, Keychain Access, 1Password, Bitwarden, KeePassXC, LastPass, Dashlane, Enpass, MacPass, Proton Pass, NordPass, Keeper, and RoboForm. You can also add other apps to skip.</li>
-<li>Please note: this detection is not complete. For example, if a browser password extension does not mark copied content as sensitive or transient, it may still be recorded. If that happens, you can delete that item from the nest.</li>
+<li><strong>These rules cannot catch every password.</strong> For example, if a browser password extension does not mark what it copies, Clipaw may save it. If that happens, delete that item from the nest.</li>
 </ul>
 <h2>Screen Recording Permission, Screen Sharing, and Recording</h2>
 <ul>
 <li><strong>Screen Recording permission</strong>: Used only for taking screenshots. Clipaw captures the screen only when you press the screenshot shortcut or choose Screenshot from the menu, and explains why before your first screenshot. Screenshots are saved locally in your nest and are never uploaded.</li>
 <li><strong>Screen sharing and screen recording</strong>:<ul>
-<li>By default, the cat, the nest, the selection overlay, the cat paw and buttons on pinned screenshots, and small tips do not appear.</li>
+<li>By default, the cat, the nest, the selection overlay, the cat paw and buttons on pinned screenshots, and small tips ask macOS to leave them out.</li>
+<li>This depends on macOS and the recording app, so it may not work in every app. Please check before you share.</li>
 <li>Pinned screenshots themselves on your desktop will appear.</li>
 <li>If you turn on the setting that allows the cat and nest to be captured in screen recordings, the cat, nest, and related elements will appear.</li>
 <li>When you take a screenshot with Clipaw and draw the selection over the cat, the cat appears in the screenshot (you can turn this off).</li>
@@ -53,11 +59,13 @@
 </ul>
 <h2>Keyboard and Mouse</h2>
 <ul>
-<li>Clipaw does not log keystrokes and does not request Input Monitoring permission.</li>
-<li>Keyboard shortcuts use macOS's built-in shortcut registration. Clipaw only reads a key combination at the moment you record a shortcut in Settings.</li>
-<li>Cursor position is read only so the cat can look toward the cursor, and is never saved.</li>
+<li>Clipaw does not monitor what you type in other apps and does not request Input Monitoring permission. It reads what you type only in its own windows, such as when you name your cat or search.</li>
+<li>macOS tells Clipaw when you press its shortcut, so Clipaw does not need to watch other keys. When you record a shortcut in Settings, Clipaw reads the keys you press.</li>
+<li>Clipaw reads the cursor position so the cat can watch and play with it, and to place screenshots. It does not keep a record of the cursor position.</li>
 <li>Clipaw reads the system's idle time (how many seconds have passed since your last input), and cannot see what keys you pressed.</li>
 </ul>
+<h2>Changes to This Policy</h2>
+<p>If this policy changes, we will update this page and the date below.</p>
 <h2>Contact Us</h2>
 <p>If you have questions about this Privacy Policy, you can reach us at:</p>
 <ul>
